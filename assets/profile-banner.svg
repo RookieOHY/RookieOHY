@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="460" viewBox="0 0 1600 460">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="0" x2="1510" y2="460" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0f0d14"/>
+      <stop offset=".52" stop-color="#18111f"/>
+      <stop offset="1" stop-color="#2a123e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(1330 218) rotate(90) scale(330)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7a2fa8" stop-opacity=".62"/>
+      <stop offset=".55" stop-color="#7a2fa8" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#7a2fa8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tile" x1="1210" y1="70" x2="1435" y2="330" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9a4cc7"/>
+      <stop offset="1" stop-color="#5d1c88"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" opacity=".16"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="460" fill="url(#bg)"/>
+  <rect width="1600" height="460" fill="url(#glow)"/>
+  <rect x="860" y="0" width="740" height="460" fill="url(#dots)" opacity=".45"/>
+
+  <g fill="none" stroke="#ffffff" opacity=".055">
+    <path d="M-80 395C210 285 390 470 670 365C930 268 1170 380 1680 238" stroke-width="2"/>
+    <path d="M-120 440C190 332 405 510 715 405C1000 308 1240 410 1680 292" stroke-width="1.5"/>
+  </g>
+
+  <g transform="translate(1328 210)">
+    <circle r="172" fill="none" stroke="#cca2e8" stroke-opacity=".15" stroke-width="1.5"/>
+    <circle r="206" fill="none" stroke="#cca2e8" stroke-opacity=".08" stroke-width="1.5" stroke-dasharray="4 12"/>
+    <circle cx="-158" cy="-112" r="5" fill="#c58be8"/>
+    <circle cx="174" cy="80" r="4" fill="#9c57c6"/>
+    <circle cx="96" cy="-186" r="3" fill="#f1ddff" opacity=".8"/>
+    <g transform="rotate(-7)">
+      <rect x="-115" y="-115" width="230" height="230" rx="55" fill="url(#tile)" stroke="#e4c6f6" stroke-opacity=".24" stroke-width="2"/>
+      <g transform="translate(0 2) scale(.255) translate(-511 -420)" fill="none" stroke="#ffffff" stroke-width="44" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M520 286C445 292 362 302 282 326L190 473C295 514 411 533 508 508Z"/>
+        <path d="M520 286C606 303 710 333 824 374L785 554C680 565 581 552 508 508Z"/>
+      </g>
+    </g>
+    <path d="M-232 112l7 19 19 7-19 7-7 19-7-19-19-7 19-7 7-19z" fill="#d8b1f2" opacity=".88"/>
+    <path d="M208-118l5 14 14 5-14 5-5 14-5-14-14-5 14-5 5-14z" fill="#c58be8" opacity=".7"/>
+  </g>
+
+  <rect x="96" y="86" width="164" height="34" rx="17" fill="#7a2fa8" fill-opacity=".28" stroke="#b56ad9" stroke-opacity=".42"/>
+  <circle cx="116" cy="103" r="4" fill="#c58be8"/>
+  <text x="128" y="108" fill="#ead9f6" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700" letter-spacing="2.2">GITHUB PROFILE</text>
+
+  <text x="94" y="208" fill="#ffffff" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="78" font-weight="760" letter-spacing="-2.6">Rookie<tspan fill="#d6acef">OHY</tspan></text>
+  <text x="98" y="260" fill="#f2edf6" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="500">Building calm tools for everyday life.</text>
+  <text x="98" y="302" fill="#b9afc5" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="19">在效率、阅读与 AI 之间，把有趣的想法做成真正好用的小工具。</text>
+
+  <rect x="98" y="336" width="62" height="3" rx="1.5" fill="#a85fd2"/>
+  <text x="98" y="379" fill="#91859e" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="600" letter-spacing="2.1">MACOS  /  TYPESCRIPT  /  SWIFT  /  GO  /  RUST</text>
+
+  <text x="1328" y="424" text-anchor="middle" fill="#93869f" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" letter-spacing="1.7">GITHUB.COM/ROOKIEOHY</text>
+</svg>
